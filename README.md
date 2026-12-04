@@ -1,6 +1,7 @@
 # EP.03.03 Proyecto (Equipo 3) — Análisis de Grafos: La Red Social de Marvel
 
 **José de Jesús Rodríguez Vargas — 125052284 — Equipo 3**
+**Damian Vidales Hernandez - 125051960 - Equipo 3** 
 **Manejo Masivo de Datos — EP.03.03 Proyecto (Equipo)**
 **UPQ — Mtro. Jose Javier Moya Moya**
 
